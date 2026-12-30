@@ -32,7 +32,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Install fish shell
-        uses: fish-shop/install-fish-shell@cfb62e5dbce0a757330639ba20444601dd671cf6 # v2.1.41
+        uses: fish-shop/install-fish-shell@3166f600016fd7836f00c1f0532086a6004087a5 # v2.1.42
       - name: Create syntactically valid fish shell file
         run: |
           echo "\
